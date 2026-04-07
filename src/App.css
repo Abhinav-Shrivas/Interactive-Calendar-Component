@@ -1,0 +1,44 @@
+/* ===================================
+   APP STYLES
+   =================================== */
+
+.app {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.app__footer {
+  text-align: center;
+  padding: var(--space-4) 0;
+}
+
+.app__footer p {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.app__footer kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 var(--space-1);
+  font-size: 0.65rem;
+  font-family: var(--font-body);
+  font-weight: var(--weight-semi);
+  color: var(--color-text-secondary);
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 1px 2px var(--color-shadow);
+}
